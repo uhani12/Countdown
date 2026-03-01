@@ -1,0 +1,23 @@
+body{
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+h1{
+
+    font-size: 100px;
+    color: rgb(0, 247, 255);
+    margin-bottom: 30px;
+}
+button{
+    font-size: 20px;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    background-color: lightblue; 
+    font-style: italic;
+    border: 0;
+
+}
+button:hover{
+    background-color: rgb(59, 105, 121);
+    
+}
